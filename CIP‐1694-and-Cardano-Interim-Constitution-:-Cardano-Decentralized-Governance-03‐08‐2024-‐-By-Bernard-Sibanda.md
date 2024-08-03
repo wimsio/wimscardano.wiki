@@ -1,9 +1,3 @@
----
-title: "CIP-1694 and Cardano Interim Constitution"
-author: "Cardano Community"
-date: "2024-08-03"
----
-
 # CIP-1694
 
 ## Introduction
